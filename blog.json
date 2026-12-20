@@ -5,6 +5,7 @@
   "author": "Kasparas Anusauskas",
   "showDescription": false,
   "menu": [
+    { "label": "AI Code Review", "tag": "codereview", "path": "/codereview/" },
     { "label": "Book Reviews", "tag": "books", "path": "/books/" },
     { "label": "TIL", "tag": "til", "path": "/til/" },
     { "label": "About", "tag": "about", "home": false }

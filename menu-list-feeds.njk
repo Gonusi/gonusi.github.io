@@ -1,0 +1,53 @@
+---
+pagination:
+  data: collections.menuLists
+  size: 1
+  alias: list
+permalink: "{{ list.url }}feed.xml"
+eleventyExcludeFromCollections: true
+layout: false
+---
+<?xml version="1.0" encoding="utf-8"?>
+{#- THIS BLOG'S OWN FILE, not a Repoet template file (it is not listed in
+    .repoet-template.json, so a template update never writes it).
+
+    One Atom feed per menu list that has its own address (blog.json "menu",
+    "path"): /codereview/feed.xml, /books/feed.xml, /til/feed.xml. A reader
+    can follow one list without the rest of the blog. The site-wide feed
+    (/feed.xml, feed.njk) is unchanged and still holds every home-page post.
+    A list with no published post has no page and no feed.
+
+    COUPLING to the template, which is still changing: this reads
+    collections.menuLists ({ label, url, posts }, posts newest first), the
+    `feed` global ({ base, author }) and the `head` filter, all made in
+    eleventy.config.js, and it copies the <entry> markup of feed.njk. When a
+    template update changes any of those, change this file to match. -#}
+{%- set listUrl %}{{ list.url | htmlBaseUrl(feed.base) }}{% endset %}
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ blog.language or 'en' }}">
+  <title>{{ list.label }} · {{ blog.title }}</title>
+  <link href="{{ page.url | htmlBaseUrl(feed.base) }}" rel="self" />
+  <link href="{{ listUrl }}" />
+  <updated>{{ list.posts | getNewestCollectionItemDate | dateToRfc3339 }}</updated>
+  <id>{{ listUrl }}</id>
+  <author>
+    <name>{{ feed.author }}</name>
+  </author>
+  {%- for post in list.posts | head(20) %}
+  {%- set absolutePostUrl %}{{ post.url | htmlBaseUrl(feed.base) }}{% endset %}
+  {%- set words = post.content | plainText %}
+  {%- set summary = post.data.description or post.data.summary or (post.content | leadSentence) %}
+  <entry>
+    <title>{{ post.data.title or (words | noteTitle) }}</title>
+    <link href="{{ absolutePostUrl }}" />
+    <updated>{{ post.date | dateToRfc3339 }}</updated>
+    <id>{{ absolutePostUrl }}</id>
+    {%- if summary %}
+    <summary>{{ summary }}</summary>
+    {%- endif %}
+    {%- for t in post.data.tags | tagLine %}
+    <category term="{{ t.label }}" />
+    {%- endfor %}
+    <content type="html">{{ post.content | renderTransforms(post.data.page, feed.base) }}</content>
+  </entry>
+  {%- endfor %}
+</feed>
