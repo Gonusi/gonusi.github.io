@@ -17,7 +17,7 @@
 <body>
 <main>
 <h1>Outlines of Us: Privacy Policy</h1>
-<p><small>Last updated: 20 December 2026</small></p>
+<p><small>Last updated 22 December 2026</small></p>
 
 <div class="summary">
 <p><strong>In short.</strong> Outlines of Us turns your photos into coloring pages on your iPhone. There is no account, no advertising and no tracking. Your photos leave your iPhone in one case only: when you ask for an AI redraw of a page and agree to send that one photo to OpenAI.</p>
@@ -27,14 +27,15 @@
 <p>Outlines of Us is made by Kasparas Anusauskas, an independent developer. For any privacy question or request, write to <a href="mailto:apps@kasparasanusauskas.com">apps@kasparasanusauskas.com</a>.</p>
 
 <h2>Photos and drawings</h2>
-<p>The app reads only the photos you choose, take with the camera or share to it. The free drawing is made on your iPhone. Your photos, drawings, book title and PDFs are stored inside the app on your iPhone. They are removed when you discard the book or delete the app. AI redraws you paid for are the exception: the app keeps them on your iPhone, also after you discard the book, until you delete them in Settings or delete the app. We cannot see any of this.</p>
+<p>The app reads only the photos you choose, take with the camera or share to it. The free drawing is made on your iPhone. Each editable book keeps its source photos, drawings, title, edits and layout in the app on your iPhone. Cropping a page changes what you see and print. The original photo remains in the editable book so you can change the crop later.</p>
+<p>Discarding the current book leaves other saved copies intact. To remove an earlier copy, swipe left on it in Saved books and confirm deletion. AI redraws also remain in Settings under AI redraws until you delete them there. Deleting the app removes its local books and drawings. Copies you exported to Files, Photos or other apps remain wherever you saved them.</p>
 
 <h2>AI redraw (optional)</h2>
 <p>"Repaint with AI" is optional and can be hidden in Settings. Before the first photo is sent, the app shows what will happen and asks you to agree. You can turn that question back on in Settings at any time.</p>
 <p>When you agree and tap the button for a page:</p>
 <ul>
-<li><strong>What is sent:</strong> that one photo, or only the part you kept if you cropped the page, reduced to at most 1024 pixels on its longer side, with its location and other embedded details removed. A random number that stands for the app on your iPhone is sent with it. It is not linked to your name, Apple Account or device identifiers.</li>
-<li><strong>Where it goes:</strong> to our server, which runs on Cloudflare, and from there to OpenAI, which makes the drawing and returns it. Our server passes the photo along and does not store or log it. Its logs hold only technical status and timing.</li>
+<li><strong>What is sent:</strong> that one photo, or only the part you kept if you cropped the page, reduced to at most 1024 pixels on its longer side, with its location and other embedded details removed. The app sends a persistent, randomly generated wallet identifier with the photo. The same identifier links your redraw requests to your credit balance and purchases on our server.</li>
+<li><strong>Where it goes:</strong> to our server, which runs on Cloudflare, and from there to OpenAI, which makes the drawing and returns it. Our server passes the photo along without storing or logging the photo itself. It retains a short fingerprint of the image with the request record to recognize retries for seven days. If delivery is interrupted, the app keeps the prepared photo on your iPhone and may retry the same request.</li>
 <li><strong>The random number:</strong> it names your credit balance on our server, so a redraw can be paid for with a credit. It is also used to limit misuse.</li>
 <li><strong>OpenAI:</strong> OpenAI processes the photo under its own terms and <a href="https://openai.com/policies/privacy-policy/">privacy policy</a>. OpenAI <a href="https://developers.openai.com/api/docs/guides/your-data">states</a> that it does not use photos sent this way to train its models, and that it may keep them for up to 30 days to detect abuse, or longer where the law requires it. OpenAI is based in the United States, so the photo is processed outside the European Economic Area.</li>
 <li><strong>What is never sent:</strong> your other pages, your book title, your name or the rest of your photo library.</li>
@@ -42,7 +43,7 @@
 <p>The legal basis for this processing is your consent. If you do not want a photo sent, do not use Repaint with AI; everything else in the app works without it.</p>
 
 <h2>Purchases</h2>
-<p>Purchases are handled by Apple. We do not receive your name, payment details or Apple Account. To count AI redraw credits, the app sends Apple's signed purchase records to our server together with the random number described above. Our server keeps Apple's transaction numbers, the product bought, your credit balance and the reference numbers of redraws you paid for. Apple also tells our server when a purchase is refunded. None of this contains your name or contact details. The app stores on your iPhone whether the full version is unlocked and how many free image saves you have used.</p>
+<p>Purchases are handled by Apple. We do not receive your name, payment details or Apple Account. At launch the app sends the wallet identifier to our server to check your credit balance, even if you have never requested an AI redraw. When there are purchases to sync, the app also sends Apple’s signed purchase records. This balance check sends no photos. Our server keeps Apple’s transaction numbers, the product bought, your credit balance and the reference numbers of redraws you paid for. Apple also tells our server when a purchase is refunded. None of this contains your name or contact details. The app stores on your iPhone whether the full version is unlocked and how many free image saves you have used.</p>
 
 <h2>Usage statistics</h2>
 <p>The app keeps anonymous counts on your iPhone, such as pages drawn and PDFs shared. They contain no photos, titles or anything that identifies you, and they are not sent to us. You can turn them off in Settings, which deletes them.</p>
