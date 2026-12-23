@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="LANG">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TITLE · Face Confetti</title>
+<meta name="theme-color" content="#201a36">
+<link rel="alternate" hreflang="en" href="/apps/face-confetti/how_to_create_stickers/">
+<link rel="alternate" hreflang="ja" href="/apps/face-confetti/how_to_create_stickers/ja/">
+<style>
+*{box-sizing:border-box}
+:root{color:#211938;background:#fff9ed;font-family:ui-rounded,"Hiragino Maru Gothic ProN","Hiragino Sans",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;line-height:1.55;-webkit-text-size-adjust:100%}
+body,h1,h2,p,figure,ol{margin:0}body{font-size:18px}
+.wrap{margin:auto;max-width:1160px;padding-inline:clamp(20px,5vw,68px)}
+header{background:#201a36;color:#fff9ed;padding:18px 0 56px}
+nav,.brand,.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+nav{justify-content:space-between;margin-bottom:clamp(24px,4vw,48px)}
+.brand{font-size:21px;font-weight:840;letter-spacing:-.7px;gap:8px}.brand svg{width:42px}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1.5px}
+a:hover{text-decoration-thickness:3px}a:focus-visible{outline:3px solid #23bb9a;outline-offset:4px}
+nav a,.agents,.download{font-weight:680;min-height:44px;display:inline-flex;align-items:center}
+nav a{font-size:16px}
+.intro,main .row{display:grid;grid-template-columns:1fr 1.07fr;align-items:center;gap:clamp(28px,5vw,70px)}
+h1{font-size:clamp(42px,5.25vw,64px);line-height:1.04;font-weight:850;letter-spacing:-.055em;text-wrap:balance}
+:lang(ja) h1{font-size:clamp(34px,4.2vw,52px);line-height:1.22;letter-spacing:-.04em;word-break:keep-all}
+h1+p{margin:20px 0 12px;color:#e3ddf2;text-wrap:pretty}
+.agents{color:#6ae1c9;font-size:16px}
+figure{background:#fff9ed;color:#211938;border-radius:26px;padding:clamp(16px,2.4vw,26px)}
+img{display:block;width:100%;height:auto}
+figcaption{display:flex;align-items:center;justify-content:space-between;gap:5px;font-size:14px;flex-wrap:wrap}
+figure img{margin-bottom:18px}
+figcaption a{font-weight:bold;display:inline-flex;align-items:center;min-height:44px;color:#5a398d}
+.controls{margin-top:22px}
+.download{background:#ffcf48;color:#201a36;border-radius:40px;padding:13px 22px;gap:10px;font-size:17px;text-decoration:none}
+.download:hover{background:#ffe486}.download svg{width:22px;flex-shrink:0}
+main.wrap{padding-block:52px 72px}
+h2{font-size:clamp(25px,3vw,34px);line-height:1.2;letter-spacing:-.03em}
+main p{color:#4d435f;margin-top:12px}main p,li{font-size:17px}
+.guide{background:white;border:2px solid #eadff8;padding:14px;border-radius:18px}
+details{border-block:1px solid #d5c6e0;padding:16px 0;margin-top:32px}
+summary{font-weight:750;cursor:pointer;padding:9px 0}ol{list-style:none;padding:0;counter-reset:steps}
+li{counter-increment:steps;padding-left:52px;position:relative;margin:0 0 42px}
+li:last-child{margin-bottom:0}
+li:before{content:counter(steps);position:absolute;left:0;top:0;width:36px;height:36px;line-height:36px;border-radius:50%;text-align:center;background:#eaddff;color:#4b2885;font-weight:bold}
+.note{font-size:15px;margin-top:24px}code{font-size:.92em;word-break:break-all}
+@media(max-width:780px){
+header{padding-bottom:28px}.intro,main .row{grid-template-columns:1fr;gap:21px}
+h1{max-width:530px}h1+p{margin:12px 0 0;font-size:17px}
+.controls{margin:12px 0 0}figure{padding:16px 18px 10px;border-radius:20px}figure img{margin-bottom:2px}
+main.wrap{padding-block:32px 48px}li{margin-bottom:31px;padding-left:42px}li:before{line-height:30px;width:30px;height:30px}
+main .row .guide{margin-left:-42px;width:calc(100% + 42px)}
+}
+@media(max-width:370px){.brand{font-size:18px}.brand svg{width:34px}.agents{font-size:15px}.download{padding-inline:16px}}
+</style>
+<header><div class="wrap">
+<nav><div class="brand">
+<svg viewBox="0 0 64 64" aria-hidden="true"><path fill="#ff9859" d="M7 25 8 6q0-5 5-2l14 7q5-1 10 0l14-7q5-3 5 2l1 19C69 70-5 70 7 25Z"/><path fill="#fff9ed" d="M7 36Q20 32 32 42Q44 32 57 36C51 66 13 66 7 36Z"/><path fill="none" stroke="#382539" stroke-width="4" stroke-linecap="round" d="M17 29q4-6 8 0m14 0q4-6 8 0M26 41q3 3 6-1 3 4 6 1M30 36h4l-2 2Z"/><path stroke="#ff8292" stroke-width="4" stroke-linecap="round" d="M15 36h5m24 0h5"/></svg>
+Face Confetti</div>LOCALE</nav>
+<div class="intro"><div>
+<h1>TITLE</h1>
+<p>LEAD</p>
+<a class="agents" href="agents.md">AGENTLINK ↗</a>
+<div class="controls"><a class="download" href="ROOTFace-Confetti-5x2.png" download="Face-Confetti-5x2.png">
+<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>DOWNLOAD</a></div>
+</div><figure><img width="2560" height="1024" src="ROOTFriends.png" alt="FRIENDS"><figcaption><strong>Friends.png</strong><a href="ROOTFriends.png" download="Friends.png">SAMPLE ↓</a></figcaption></figure></div>
+</div></header>
+<main class="wrap">GUIDE</main>
+</html>

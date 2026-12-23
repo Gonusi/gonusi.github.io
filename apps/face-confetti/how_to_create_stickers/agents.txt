@@ -1,0 +1,26 @@
+# Make a Face Confetti sticker pack
+
+Deliver one ready-to-import transparent PNG named after the requested theme, for example Sakura.png. Provide the file itself to the user. No account, upload, ZIP, metadata or manifest is required. Do not send the user's pictures to a server.
+
+## Output contract
+
+- One static, upright PNG with 8-bit RGBA pixels in sRGB. Exact canvas 2560 × 1024 px. Maximum 8,388,608 bytes.
+- Exactly ten original stickers, five columns × two rows. Order is left to right, then top to bottom. Start with a fully transparent canvas.
+- Each cell is 512 × 512 px. Origin is the top left. For zero-based index i, x = (i % 5) * 512 and y = floor(i / 5) * 512.
+- Center points have x = 256, 768, 1280, 1792, 2304 and y = 256, 768.
+- Keep all art inside the inner 480 × 480 square [x+16, x+496) × [y+16, y+496). Leave the 16 px margin of every cell fully transparent on all four sides.
+- Give each tile both clearly visible artwork and transparent negative space. Center a single bold, nearly round head about 440 px wide. Ears may extend to the safe square. The app supplies an opaque cream disc under each drawing.
+- Make the ten designs distinct at thumbnail size, with a coherent palette and strong features. Do not include guide marks, a checkerboard, a contact sheet background, text, watermarks or frames. Use only art you have permission to share.
+- Use a short file stem of 1–16 characters, with a .png extension. Avoid slashes and control characters.
+
+## Production and checks
+
+Create ten cutouts individually if the art tool cannot place a grid exactly. Scale proportionally and composite onto a fresh transparent sheet. Never resize the finished sheet to a different aspect ratio. Remove the template layer before exporting.
+
+Reopen the actual file. Verify PNG signature, byte limit, orientation, dimensions, single frame, alpha, ten occupied cells, transparent margins and absence of guides. A downsample of each inner square to 32 × 32 should have at least 12 pixels with alpha above 40 and at least one with alpha below 16 on an 8-bit scale. Check the image at small size, then return the PNG and suggest saving it to Files.
+
+In Face Confetti, open Settings → Sticker packs → Import stickers, choose the PNG, preview all ten and tap Add pack. If the name is taken, create a numbered copy unless the owner explicitly wants to replace their own existing pack. Drag the pack to the first position to make it the default for new photos.
+
+[Drawing template](https://kasparasanusauskas.com/apps/face-confetti/how_to_create_stickers/Face-Confetti-5x2.png)
+[Valid example](https://kasparasanusauskas.com/apps/face-confetti/how_to_create_stickers/Friends.png)
+[Illustrated instructions](https://kasparasanusauskas.com/apps/face-confetti/how_to_create_stickers/)
