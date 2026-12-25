@@ -2,7 +2,7 @@
 <html lang="LANG">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TITLE · Face Confetti</title>
+<title>TITLE · Just Us &amp; Pandas</title>
 <meta name="theme-color" content="#201a36">
 <link rel="alternate" hreflang="en" href="/apps/face-confetti/how_to_create_stickers/">
 <link rel="alternate" hreflang="ja" href="/apps/face-confetti/how_to_create_stickers/ja/">
@@ -54,7 +54,7 @@ main .row .guide{margin-left:-42px;width:calc(100% + 42px)}
 <header><div class="wrap">
 <nav><div class="brand">
 <svg viewBox="0 0 64 64" aria-hidden="true"><path fill="#ff9859" d="M7 25 8 6q0-5 5-2l14 7q5-1 10 0l14-7q5-3 5 2l1 19C69 70-5 70 7 25Z"/><path fill="#fff9ed" d="M7 36Q20 32 32 42Q44 32 57 36C51 66 13 66 7 36Z"/><path fill="none" stroke="#382539" stroke-width="4" stroke-linecap="round" d="M17 29q4-6 8 0m14 0q4-6 8 0M26 41q3 3 6-1 3 4 6 1M30 36h4l-2 2Z"/><path stroke="#ff8292" stroke-width="4" stroke-linecap="round" d="M15 36h5m24 0h5"/></svg>
-Face Confetti</div>LOCALE</nav>
+Just Us &amp; Pandas</div>LOCALE</nav>
 <div class="intro"><div>
 <h1>TITLE</h1>
 <p>LEAD</p>

@@ -1,4 +1,4 @@
-# Make a Face Confetti sticker pack
+# Make a Just Us & Pandas sticker pack
 
 Deliver one ready-to-import transparent PNG named after the requested theme, for example Sakura.png. Provide the file itself to the user. No account, upload, ZIP, metadata or manifest is required. Do not send the user's pictures to a server.
 
@@ -19,7 +19,7 @@ Create ten cutouts individually if the art tool cannot place a grid exactly. Sca
 
 Reopen the actual file. Verify PNG signature, byte limit, orientation, dimensions, single frame, alpha, ten occupied cells, transparent margins and absence of guides. A downsample of each inner square to 32 × 32 should have at least 12 pixels with alpha above 40 and at least one with alpha below 16 on an 8-bit scale. Check the image at small size, then return the PNG and suggest saving it to Files.
 
-In Face Confetti, open Settings → Sticker packs → Import stickers, choose the PNG, preview all ten and tap Add pack. If the name is taken, create a numbered copy unless the owner explicitly wants to replace their own existing pack. Drag the pack to the first position to make it the default for new photos.
+In Just Us & Pandas, open Settings → Sticker packs → Import stickers, choose the PNG, preview all ten and tap Add pack. If the name is taken, create a numbered copy unless the owner explicitly wants to replace their own existing pack. Drag the pack to the first position to make it the default for new photos.
 
 [Drawing template](https://kasparasanusauskas.com/apps/face-confetti/how_to_create_stickers/Face-Confetti-5x2.png)
 [Valid example](https://kasparasanusauskas.com/apps/face-confetti/how_to_create_stickers/Friends.png)

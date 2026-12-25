@@ -1,17 +1,17 @@
 <ol>
 <li><div class="row"><div><h2>Draw on a new layer</h2>
 <p>Open the template in your drawing app. Draw one face over each circle, working across the top row and then the bottom. Keep the edges clear. A bold expression makes even a small sticker easy to read.</p>
-<p>The circles show where faces go. Hair and ears can reach the dashed square. Each sticker gets a solid cream backing in Face Confetti.</p></div>
+<p>The circles show where faces go. Hair and ears can reach the dashed square. Each sticker gets a solid cream backing in Just Us &amp; Pandas.</p></div>
 <img class="guide" src="Face-Confetti-5x2.png" width="2560" height="1024" alt="Five columns and two rows with purple face guides and dashed safe areas."></div></li>
 <li><h2>Hide the guides and save</h2>
 <p>Hide the template layer. Export the entire sheet as one transparent PNG and save it to Files. Keep the original size of <strong>2560 × 1024 px</strong> and stay within <strong>8 MB</strong>. Each square is 512 × 512 px with 16 px of clear space on each side.</p>
 <p>Name the file after your pack. For example, <strong>Sakura.png</strong> will appear as <strong>Sakura</strong>. Use up to 16 characters before the extension.</p></li>
 <li><h2>Try it on a photo</h2>
-<p>In Face Confetti, go to <strong>Settings → Sticker packs → Import stickers</strong>. Choose your PNG, check the ten stickers and tap <strong>Add pack</strong>. Drag it to the top to use it automatically on new photos.</p>
+<p>In Just Us &amp; Pandas, go to <strong>Settings → Sticker packs → Import stickers</strong>. Choose your PNG, check the ten stickers and tap <strong>Add pack</strong>. Drag it to the top to use it automatically on new photos.</p>
 <p>If the name is taken, keep both by creating a numbered copy like Sakura_2, replace your own pack in place or cancel. Built-in packs are protected. You can have up to eight custom packs.</p></li>
 </ol>
 <details><summary>Making stickers with an AI assistant?</summary>
-<p>Give your assistant this <a href="agents.md">specification for AI agents</a> and a theme. For example, “Make me a Face Confetti pack of ten sleepy fruit faces. Use these instructions and return the finished PNG.”</p>
+<p>Give your assistant this <a href="agents.md">specification for AI agents</a> and a theme. For example, “Make me a Just Us &amp; Pandas pack of ten sleepy fruit faces. Use these instructions and return the finished PNG.”</p>
 <p>Save the original file to Files. A screenshot or a compressed photo can lose transparency and change the size.</p>
 </details>
 <p class="note">To share a pack, send the original PNG as a file. Only share artwork you have permission to distribute. To import a hosted pack, use Import from URL with a direct HTTPS link to the PNG.</p>
